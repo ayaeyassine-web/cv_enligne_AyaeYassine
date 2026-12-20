@@ -1,0 +1,188 @@
+/* STYLE GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* EN-TETE */
+
+header {
+    background-color: #f2f4f7;
+    border-bottom: 2px solid #1d3557;
+    padding: 35px 20px;
+}
+
+.header-content {
+    max-width: 950px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.photo {
+    width: 145px;
+    height: 165px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+}
+
+.identity h1 {
+    color: #1d3557;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.identity h2 {
+    color: #444444;
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.identity p {
+    color: #666666;
+}
+
+
+/* BOUTON TELECHARGEMENT */
+
+.download-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 18px;
+    background-color: #1d3557;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.download-button:hover {
+    background-color: #345477;
+    text-decoration: none;
+}
+
+
+/* CONTENU PRINCIPAL */
+
+main {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dddddd;
+}
+
+section h2 {
+    color: #1d3557;
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #1d3557;
+}
+
+section h3 {
+    color: #333333;
+    font-size: 16px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+section p {
+    text-align: justify;
+}
+
+ul {
+    padding-left: 25px;
+    margin-top: 5px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+
+/* FORMATION ET EXPERIENCES */
+
+.item {
+    margin-bottom: 18px;
+}
+
+.date {
+    color: #666666;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+
+/* LIENS */
+
+a {
+    color: #1d3557;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* PIED DE PAGE */
+
+footer {
+    background-color: #f2f4f7;
+    text-align: center;
+    padding: 15px;
+    color: #666666;
+    border-top: 1px solid #dddddd;
+    font-size: 14px;
+}
+
+
+/* VERSION TELEPHONE */
+
+@media screen and (max-width: 600px) {
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .photo {
+        width: 130px;
+        height: 150px;
+    }
+
+    .identity h1 {
+        font-size: 25px;
+    }
+
+    .identity h2 {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+
+    section h2 {
+        font-size: 18px;
+    }
+
+}
